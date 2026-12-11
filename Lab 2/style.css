@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+    font-family: Helvetica;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+header {
+    margin: 30px;
+    padding: 0px;
+}
+
+nav {
+    margin-top: 15px;
+    padding: 0;
+}
+
+main {
+    margin: 20px;
+    padding: 0;
+    max-width: 900px; 
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 10px;
+}
+
+p {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 10px;
+    margin-top: 20px;
+    max-width: 700px;
+}
+
+ul {
+    margin: 0;
+    padding-left: 10px;
+}
+
+li {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+img {
+    margin-left: 10px;
+    width: 100%;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 500;
+    margin-right: 20px;
+}
+
+a:hover {
+    color: orange;
+}
+
+table {
+    width: 100%;
+    max-width: 700px;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+th, td {
+    padding: 12px 10px;
+    border: 1px solid #000000;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+th {
+    font-weight: 700;
+}
+
+footer {
+    background-color: black;
+    padding: 15px 20px;
+    width: 100%;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+
+/* ================= НОВЫЕ СТИЛИ ДЛЯ ФОРМ ================= */
+
+.form {
+    margin-bottom: 15px;
+}
+
+.form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+.radio-list label {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: orange;
+}
+
+.login-page {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('images/bg.png') center/cover no-repeat;
+}
+
+.login {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 350px;
+}
+
+.login h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.login button {
+    width: 100%;
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Construct</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Food Construct</h1>
+    <nav>
+        <a href="/">О нас</a>
+        <a href="/">Собрать ланч</a>
+        <a href="/">Заказы</a>
+        <a href="login.html">Вход</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <img src="images/i.png" alt="Еда">
+        <h2>О нас</h2>
+        <p>
+            Food Construct - доставка бизнес-ланчей в Москве. Мы привезем вам горячую вкусную еду в любую точку города к назначенному времени.
+        </p>
+    </section>
+
+    <section>
+        <h2>Преимущества Food Construct</h2>
+        <ul>
+            <li>Привозим обед к назначенному времени без опозданий</li>
+            <li>Надежно упаковываем блюда в удобные контейнеры бесплатно</li>
+            <li>Доставляем ланчи весь день с 7:00 до 23:00</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Топ-5 популярных блюд</h2>
+        <table>
+            <tr>
+                <th></th>
+                <th>Название</th>
+                <th>Кол-во заказов в неделю</th>
+                <th>Цена, руб</th>
+            </tr>
+            <tr>
+                <td>1</td> 
+                <td>Лазанья</td> 
+                <td>185</td> 
+                <td>385</td>
+            </tr>
+            <tr>
+                <td>2</td> 
+                <td>Том Ям с креветками</td> 
+                <td>161</td> 
+                <td>365</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Норвежский суп</td>
+                <td>144</td>
+                <td>270</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Жаренная картошка с грибами</td>
+                <td>132</td>
+                <td>150</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Котлеты из курицы с картофельным пюре</td>
+                <td>128</td>
+                <td>225</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Форма обратной связи</h2>
+        <form action="https://httpbin.org/post" method="POST" enctype="multipart/form-data">
+            <div class="form">
+                <label for="fio">ФИО:</label>
+                <input type="text" id="fio" name="fio" class="form-input" required>
+            </div>
+
+            <div class="form">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" class="form-input" required>
+            </div>
+
+            <div class="form">
+                <label>Откуда узнали о нас:</label>
+                <div class="radio-list">
+                    <label><input type="radio" name="source" value="friends" required> Друзья</label>
+                    <label><input type="radio" name="source" value="internet"> Интернет</label>
+                    <label><input type="radio" name="source" value="advertising"> Реклама</label>
+                </div>
+            </div>
+
+            <div class="form">
+                <label for="request-type">Тип обращения:</label>
+                <select id="request-type" name="request_type" class="form-input">
+                    <option value="complaint">Жалоба</option>
+                    <option value="suggestion">Предложение</option>
+                </select>
+            </div>
+
+            <div class="form">
+                <label for="message">Текст сообщения:</label>
+                <textarea id="message" name="message" rows="5" class="form-input" required></textarea>
+            </div>
+
+            <div class="form">
+                <label for="file">Вложения:</label>
+                <input type="file" id="file" name="attachment">
+            </div>
+
+            <div class="form checkbox">
+                <label>
+                    <input type="checkbox" name="consent" required> 
+                    Даю согласие на обработку персональных данных
+                </label>
+            </div>
+
+            <button type="submit">Отправить</button>
+        </form>
+    </section>
+
+    <footer id="contacts">
+        <p>Позвонить нам +8-800-555-35-35</p>
+    </footer>
+</main>
+
+</body>
+</html>
