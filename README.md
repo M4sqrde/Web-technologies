@@ -3,7 +3,7 @@
 
 - [Лабораторная работа №1](https://m4sqrde.github.io/Web-technologies/Lab%201)
 - [Лабораторная работа №2](https://m4sqrde.github.io/Web-technologies/Lab%202)
-- [Лабораторная работа №3]
+- [Лабораторная работа №3](https://m4sqrde.github.io/Web-technologies/Lab%203)
 - [Лабораторная работа №4]
 - [Лабораторная работа №5]
 - [Лабораторная работа №6]
