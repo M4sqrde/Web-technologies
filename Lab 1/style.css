@@ -1,68 +1,116 @@
+
+* {
+    box-sizing: border-box;
+    font-family: Helvetica;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+}
+
 header {
-    padding: 10px;
-    margin: 20px;
+    margin: 30px;
+    padding: 0px;
+}
+
+nav {
+    margin-top: 15px;
+    padding: 0;
 }
 
 main {
-    margin: 38px;
+    margin: 20px;
+    padding: 0;
+    max-width: 900px; 
+}
+
+section {
+    margin-bottom: 30px;
 }
 
 h1 {
-    font-family: Arial;
     font-size: 32px;
-    padding: 10px;
+    font-weight: 700;
+    margin: 0;
 }
 
 h2 {
-    font-family: Arial;
-    font-size: 28px;
-}
-
-img {
-    width: 650px;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 10px;
 }
 
 p {
-    width: 700px;
-    font-size: 20px;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 10px;
+    margin-top: 20px;
+    max-width: 700px;
+}
+
+ul {
+    margin: 0;
+    padding-left: 10px;
+}
+
+li {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+img {
+    margin-left: 10px;
+    width: 100%;
+    max-width: 650px;
+    margin-bottom: 20px;
 }
 
 a {
     text-decoration: none;
-    font-family: Arial;
-    font-size: 16px;
     color: black;
-    padding: 10px;
-}
-
-li{
     font-size: 20px;
-}
-
-table {
-    border-collapse: collapse;
-    text-align: center;
-    width: 450px;
-}
-
-td, th {
-    border: 1px solid black;
-    width: 20px;
-    height: 30px;
-    font-family: Arial;
-    font-size: 16px;
+    font-weight: 500;
+    margin-right: 20px;
 }
 
 a:hover {
-    color: rgb(118, 19, 247);
+    color: orange;
+}
+
+table {
+    width: 100%;
+    max-width: 700px;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+th, td {
+    padding: 12px 10px;
+    border: 1px solid #000000;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+th {
+    font-weight: 700;
 }
 
 footer {
-    padding: 10px;
-    font-family: Arial;
-    font-size: 16px;
-    background-color: rgb(28, 26, 30);
-    color: rgb(242, 221, 255);
+    background-color: black;
+    padding: 15px 20px;
     width: 100%;
     margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
 }
