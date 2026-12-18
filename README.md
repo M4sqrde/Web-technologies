@@ -1,9 +1,9 @@
 # Основы веб технологий
 ## Лабораторные работы:
 
-- [Лабораторная работа №1](https://m4sqrde.github.io/Web-technologies/Lab%201)
-- [Лабораторная работа №2](https://m4sqrde.github.io/Web-technologies/Lab%202)
-- [Лабораторная работа №3](https://m4sqrde.github.io/Web-technologies/Lab%203)
+- [Лабораторная работа №1](Lab%201/index.html)
+- [Лабораторная работа №2](Lab%202/index.html)
+- [Лабораторная работа №3](Lab%203/index.html)
 - [Лабораторная работа №4]
 - [Лабораторная работа №5]
 - [Лабораторная работа №6]

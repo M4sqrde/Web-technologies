@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авторизация - Food Construct</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+    <div class="login">
+        <h2>Вход в систему</h2>
+        <form action="https://httpbin.org/post" method="POST">
+            
+            <div class="form">
+                <label for="login">Логин:</label>
+                <input type="text" id="login" name="login" class="form-input" required>
+            </div>
+
+            <div class="form">
+                <label for="password">Пароль:</label>
+                <input type="password" id="password" name="password" class="form-input" required>
+            </div>
+
+            <div class="form checkbox">
+                <label>
+                    <input type="checkbox" name="remember_me"> 
+                    Запомнить меня
+                </label>
+            </div>
+
+            <button type="submit">Войти</button>
+        </form>
+    </div>
+
+</body>
+</html>

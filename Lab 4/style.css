@@ -1,0 +1,420 @@
+* {
+    box-sizing: border-box;
+    font-family: Helvetica;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    margin: 30px;
+    padding: 0px;
+}
+
+nav {
+    margin-top: 15px;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+main {
+    margin: 20px;
+    padding: 0;
+    max-width: 900px;
+    flex: 1;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 10px;
+}
+
+p {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 10px;
+    margin-top: 20px;
+    max-width: 700px;
+}
+
+ul {
+    margin: 0;
+    padding-left: 10px;
+}
+
+li {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+img {
+    margin-left: 10px;
+    width: 100%;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 500;
+    margin-right: 20px;
+}
+
+a:hover {
+    color: orange;
+}
+
+nav a:hover, nav a.active {
+    color: tomato;
+}
+
+table {
+    width: 100%;
+    max-width: 700px;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+th, td {
+    padding: 12px 10px;
+    border: 1px solid #000000;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+th {
+    font-weight: 700;
+}
+
+footer {
+    background-color: black;
+    padding: 15px 20px;
+    width: 100%;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+
+.form {
+    margin-bottom: 15px;
+    margin-left: 10px;
+}
+
+.form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+.radio-list label {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+button {
+    margin-left: 10px;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    font-size: 16px;
+}
+
+button:hover {
+    background: orange;
+}
+
+.login-page {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('images/bg.png') center/cover no-repeat;
+}
+
+.login {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 350px;
+}
+
+.login h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.login button {
+    width: 100%;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 40px;
+    border-radius: 35px;
+    background: white;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.card:hover, .card.selected {
+    border: 2px solid tomato;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 35px;
+    margin-bottom: 15px;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+    margin-left: 0;
+}
+
+.card .price {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 10px 0 5px;
+}
+
+.card .name {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 0 0 10px;
+    flex-grow: 1;
+}
+
+.card .weight {
+    color: gray;
+    margin: 0 0 20px;
+}
+
+.card button {
+    margin-top: auto;
+    margin-left: 0;
+    background: #f1eee9;
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background 0.3s, color 0.3s;
+    color: black;
+}
+
+.card:hover button, .card.selected button {
+    background: tomato;
+    color: white;
+}
+
+.order-section {
+    margin-top: 50px;
+}
+
+.order-form {
+    display: flex;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.order-left, .order-right {
+    flex: 1;
+}
+
+.order-form h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    margin-left: 10px;
+}
+
+.order-form select, .order-form textarea, .order-form input {
+    max-width: 100%;
+}
+
+.order-form small {
+    display: block;
+    color: gray;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+#box {
+    margin-left: 10px;
+    margin-bottom: 20px;
+}
+
+#box h4 {
+    margin: 15px 0 5px;
+    font-size: 18px;
+}
+
+#box p {
+    margin: 0;
+    font-size: 16px;
+    max-width: none;
+}
+
+#box .total {
+    margin-top: 20px;
+}
+
+#box .total p {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.btn-secondary {
+    background: white;
+    color: black;
+    border: 1px solid #ccc;
+}
+
+.btn-secondary:hover {
+    background: #f1eee9;
+}
+
+@media (max-width: 800px) {
+    nav {
+        justify-content: space-between;
+    }
+    img {
+        max-width: 500px;
+    }
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    h1 {
+        text-align: center;
+    }
+    nav {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+    nav a {
+        font-size: 24px;
+    }
+    h2 {
+        text-align: center;
+    }
+    img {
+        max-width: 100%;
+    }
+    th, td {
+        font-size: 13px;
+    }
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+    .order-form {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .form-buttons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 400px) {
+    th, td {
+        font-size: 11px;
+    }
+}
+
+@media print {
+    nav, button, .order-section, .form-buttons, input[type="file"] {
+        display: none !important;
+    }
+    body {
+        background: white;
+        color: black;
+        font-size: 14pt;
+    }
+    header, main, footer {
+        margin: 0;
+        padding: 0;
+    }
+    footer {
+        background: transparent;
+        color: black;
+        border-top: 1px solid black;
+        margin-top: 20px;
+    }
+    footer p {
+        color: black;
+    }
+    .card {
+        border: 1px solid #ccc;
+        filter: none;
+        page-break-inside: avoid;
+    }
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
